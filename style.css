@@ -29,12 +29,12 @@ footer{text-align:center;border-top:1px solid #30383a;padding:25px 12px 32px;col
 .tile-desc{display:block;color:#aab2b5;font:500 13px/1.5 Inter,Arial,sans-serif;letter-spacing:0;text-align:center}
 @media(max-width:760px){.tile-title{font-size:18px}.tile-desc{font-size:11px}}
 .article-block img.section-image {
-    width: 130px !important;
-    height: 130px !important;
-    max-width: 130px !important;
-    max-height: 130px !important;
-    object-fit: contain;
-    display: block;
-    margin: 15px auto;
-    border-radius: 18px;
+    width: 100px !important;
+    height: 100px !important;
+    max-width: 100px !important;
+    max-height: 100px !important;
+    object-fit: contain !important;
+    display: block !important;
+    margin: 12px auto !important;
+    border-radius: 14px;
 }
