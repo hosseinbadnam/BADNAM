@@ -43,7 +43,6 @@ footer{text-align:center;border-top:1px solid #30383a;padding:25px 12px 32px;col
   width: 100%;
   max-width: 100%;
   box-sizing: border-box;
-  overflow: hidden;
 }
 
 .jolan-content pre {
@@ -56,8 +55,8 @@ footer{text-align:center;border-top:1px solid #30383a;padding:25px 12px 32px;col
   direction: rtl;
   text-align: right;
   font-family: inherit;
-  font-size: inherit;
-  line-height: 2;
+  font-size: 16px;
+  line-height: 1.6;
   margin: 0;
-  padding: 0;
+  padding: 16px;
 }
