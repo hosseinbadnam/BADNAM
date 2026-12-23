@@ -38,3 +38,26 @@ footer{text-align:center;border-top:1px solid #30383a;padding:25px 12px 32px;col
     margin: 12px auto !important;
     border-radius: 14px;
 }
+
+.jolan-content {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.jolan-content pre {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  direction: rtl;
+  text-align: right;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: 2;
+  margin: 0;
+  padding: 0;
+}
